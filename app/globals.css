@@ -1,6 +1,0 @@
-@tailwind base; @tailwind components; @tailwind utilities;
-:root { --bg:#F5F7FA; --fg:#101D35; --card:#fff; --line:#dde3ec; }
-.dark { --bg:#0b1426; --fg:#e8edf5; --card:#101D35; --line:#24365a; }
-body { background:var(--bg); color:var(--fg); font-family:Inter,system-ui,sans-serif; font-variant-numeric:tabular-nums; }
-h1,h2,h3 { font-family:Manrope,Inter,sans-serif; }
-.card { background:var(--card); border:1px solid var(--line); border-radius:6px; }
