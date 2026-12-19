@@ -9,7 +9,7 @@ type ResearchOptions = {
 export async function runLiveResearch({ query, allowedDomains, system }: ResearchOptions) {
   const apiKey = process.env.OPENAI_API_KEY;
   if (!apiKey) throw new Error("OPENAI_API_KEY is not configured in Vercel.");
-  const model = process.env.OPENAI_MODEL || "gpt-6.3-astra";
+  const model = process.env.OPENAI_MODEL || "gpt-4.1-mini";
   const tool: Record<string, unknown> = { type: "web_search", search_context_size: "medium" };
   if (allowedDomains?.length) tool.filters = { allowed_domains: allowedDomains };
 
